@@ -31,7 +31,7 @@ export const coreServices: CoreService[] = [
     id: 'service-1',
     title: 'IT Support & Technical Troubleshooting',
     description:
-      'Dedicated remote and on-site technical support for Windows & Linux workstations, software diagnostics, hardware troubleshooting, and rapid issue resolution to keep businesses running smoothly.',
+      'Dedicated remote and on-site technical support for Windows workstations, software diagnostics, hardware troubleshooting, and rapid issue resolution to keep businesses running smoothly.',
     icon: 'fas fa-headset',
     iconColor: 'var(--blue)'
   },
@@ -39,7 +39,7 @@ export const coreServices: CoreService[] = [
     id: 'service-2',
     title: 'IT Administration & System Management',
     description:
-      'End-to-end office IT administration, MikroTik router & network security configuration, user access management, server maintenance, and automated data backup solutions.',
+      'End-to-end office IT administration, Account & network security configuration, user access management, log maintenance, and automated data backup solutions.',
     icon: 'fas fa-network-wired',
     iconColor: 'var(--green)'
   },
@@ -108,7 +108,7 @@ export const workSkillHighlights: WorkSkillHighlight[] = [
     id: 'wskill-1',
     title: 'IT Support & Technical Troubleshooting',
     category: 'Remote & On-Site Support',
-    summary: 'Rapid diagnosis and resolution of Windows/Linux OS issues, software crashes, workstation bottlenecks, and remote desktop support via AnyDesk & TeamViewer.',
+    summary: 'Rapid diagnosis and resolution of Windows issues, software crashes, workstation bottlenecks, and remote desktop support via AnyDesk & TeamViewer.',
     proficiency: 96,
     icon: 'fas fa-headset',
     gradient: 'linear-gradient(135deg, #2563eb, #06b6d4)'
@@ -133,15 +133,6 @@ export const workSkillHighlights: WorkSkillHighlight[] = [
   },
   {
     id: 'wskill-4',
-    title: 'Network Engineering & Server Security',
-    category: 'MikroTik & Infrastructure',
-    summary: 'MikroTik RouterOS bandwidth management, dual-ISP auto-failover, WireGuard VPN tunnels, LAN cabling, and automated NAS/cloud server backup setups.',
-    proficiency: 92,
-    icon: 'fas fa-network-wired',
-    gradient: 'linear-gradient(135deg, #0ea5e9, #2563eb)'
-  },
-  {
-    id: 'wskill-5',
     title: 'Web Development & E-Commerce Portals',
     category: 'Full-Stack Web Solutions',
     summary: 'Building fast, responsive business websites, custom web applications, e-commerce catalogs, and secure local payment gateway integrations.',
@@ -150,7 +141,7 @@ export const workSkillHighlights: WorkSkillHighlight[] = [
     gradient: 'linear-gradient(135deg, #f59e0b, #ef4444)'
   },
   {
-    id: 'wskill-6',
+    id: 'wskill-5',
     title: 'IT Consulting & Hardware Engineering',
     category: 'Technology Strategy & Builds',
     summary: 'Helping businesses solve technology challenges through strategic IT consulting, custom workstation assembly, BIOS tuning, and scalable office upgrades.',
@@ -411,7 +402,7 @@ export const testimonials: Testimonial[] = [
   },
   {
     id: 108,
-    name: 'Tithi Roy',
+    name: 'Jinnat Islam Tithi',
     role: "Owner & Henna Artist, Tithi's Henna Artwork (Rajshahi)",
     badge: "Tithi's Henna Artwork",
     badgeClass: 'badge-client',
@@ -470,7 +461,7 @@ export const featuredProjects: Project[] = [
   },
   {
     id: 'project-5',
-    title: 'টেককথা ও টিপস (Istiak Blog)',
+    title: 'টেককথা ও টিপস (Blog Site)',
     category: 'Bengali Tech Blog',
     image: projectCardImage,
     description: 'A Bengali technology blog publishing practical, easy-to-follow articles on the latest tech updates, AI tools, mobile and computer tips, and career skills for everyday users.',
@@ -765,7 +756,7 @@ export const educationItems: EducationItem[] = [
     id: 'edu-4',
     typeBadge: 'Primary & Secondary Academy',
     badgeIcon: 'fas fa-book-reader',
-    institution: 'মসজিদ মিশন একাডেমী, রাজশাহী- Masjid Mission Academy, Rajshahi',
+    institution: 'Masjid Mission Academy School & College, Rajshahi',
     description: 'Foundational Studies (Class - Play to Seven)'
   }
 ];

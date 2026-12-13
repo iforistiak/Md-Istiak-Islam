@@ -7,6 +7,8 @@ import {
   personalProfileInfo,
   workExperiences,
   testimonials,
+  featuredProjects,
+  projectCardImage,
   educationItems,
   interestsData,
   convertGoogleDriveLink,
@@ -80,21 +82,69 @@ test('heroDescription and coreServices reflect user profession and services on t
   ]);
 });
 
-test('testimonials are completely replaced with 8 new service-related reviews', () => {
+test('testimonials are completely replaced with 8 project-based reviews', () => {
   assert.equal(testimonials.length, 8);
   const ids = testimonials.map((t) => t.id);
   assert.deepEqual(ids, [101, 102, 103, 104, 105, 106, 107, 108]);
   const badges = testimonials.map((t) => t.badge);
   assert.deepEqual(badges, [
-    'IT Support & Troubleshooting',
-    'IT Administration & Office Ops',
-    'Web Development Service',
-    'IT Consulting & Strategy',
-    'Technical Support & Hardware',
-    'CRM & Admin Automation',
-    'Network & Server Administration',
-    'Web Portal & Ongoing IT Support'
+    'Smart Dr. Queue',
+    'Data Collector System',
+    'JobLine Portal',
+    'QR Attendance System',
+    'টেককথা ও টিপস Blog',
+    'Education Info Hub BD',
+    'FAST CV Builder',
+    "Tithi's Henna Artwork"
   ]);
+});
+
+test('featuredProjects contains all 8 user real projects with correct metadata and single illustration image', () => {
+  assert.equal(featuredProjects.length, 8);
+  assert.equal(projectCardImage, '/assets/aistudio/project-concept-business-horizontal-illustration-vector_17bc5795.jpg');
+
+  const titles = featuredProjects.map((p) => p.title);
+  assert.deepEqual(titles, [
+    'Smart Dr. Queue',
+    'Data Collector by Istiak',
+    'JobLine - Free Job Portal',
+    'QR Based Attendance Management System',
+    'টেককথা ও টিপস (Istiak Blog)',
+    'Education Institute Info Hub BD',
+    'FAST CV - Professional CV Builder',
+    "Tithi's Henna Artwork"
+  ]);
+
+  const categories = featuredProjects.map((p) => p.category);
+  assert.deepEqual(categories, [
+    'Healthcare Web App',
+    'Data Management System',
+    'Job Portal',
+    'Attendance Management System',
+    'Bengali Tech Blog',
+    'Education Directory',
+    'Career Tool',
+    'Client Business Website'
+  ]);
+
+  const urls = featuredProjects.map((p) => p.siteUrl);
+  assert.deepEqual(urls, [
+    'https://hlwdoctor.vercel.app/',
+    'https://youridinfo.vercel.app/',
+    'https://bdjobline.vercel.app/',
+    'https://freeams.vercel.app/',
+    'https://istiakblog.vercel.app/',
+    'https://eduinfobd.vercel.app/',
+    'http://fastcv.pro.bd/',
+    'https://mdistiakislam.github.io/Tithi-s-Henna-Artwork/'
+  ]);
+
+  for (const project of featuredProjects) {
+    assert.equal(project.image, projectCardImage);
+    assert.ok(project.inquiryUrl.startsWith('https://wa.me/+8801640092412'));
+    assert.ok(project.tags.length >= 4);
+    assert.ok(project.description.length > 30);
+  }
 });
 
 test('educationItems includes Class of 2024 for Rajshahi Court College and Bangla Masjid Mission Academy title', () => {
